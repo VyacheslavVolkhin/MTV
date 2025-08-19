@@ -2,7 +2,277 @@
 <!-- footer -->
 <footer class="footer">
 	<div class="inner-wrap">
-		333333
+		<div class="footer-action-wrap">
+			<a href="" class="btn button-clear" id="button-up">
+				<div class="button-ico">
+					<img src="./img/icons/arrow-slider.svg" alt="">
+				</div>
+				<div class="button-title">Вверх</div>
+			</a>
+		</div>
+		<div class="footer-main-wrap">
+			<div class="menu-inner-wrap">
+				<div class="menu-wrap">
+					<div class="menu-title">
+						<div class="btn button-clear">
+							<div class="button-title">О Талантах</div>
+							<div class="button-ico">
+								<img src="./img/icons/arrow-slider.svg" alt="">
+							</div>
+						</div>
+					</div>
+					<ul class="menu">
+						<li><a href="">Развивать</a></li>
+						<li><a href="">Обучать</a></li>
+						<li><a href="">Перформить</a></li>
+						<li><a href="">Вдохновлять</a></li>
+					</ul>
+				</div>
+				<div class="menu-wrap">
+					<div class="menu-title">
+						<div class="btn button-clear">
+							<div class="button-title">O Motivity</div>
+							<div class="button-ico">
+								<img src="./img/icons/arrow-slider.svg" alt="">
+							</div>
+						</div>
+					</div>
+					<ul class="menu">
+						<li><a href="">Обучать</a></li>
+						<li><a href="">Мотивировать</a></li>
+						<li><a href="">Онбордить</a></li>
+						<li><a href="">Общаться</a></li>
+					</ul>
+				</div>
+			</div>
+			<div class="actions-inner-wrap">
+				<div class="action-wrap">
+					<a href="" class="btn button-att-second">
+						<div class="button-title">Заказать демо</div>
+					</a>
+				</div>
+				<div class="soc-wrap">
+					<a href="" class="btn">
+						<div class="button-ico">
+							<img src="./img/icons/soc01.svg" alt="">
+						</div>
+					</a>
+					<a href="" class="btn">
+						<div class="button-ico">
+							<img src="./img/icons/soc02.svg" alt="">
+						</div>
+					</a>
+					<a href="" class="btn">
+						<div class="button-ico">
+							<img src="./img/icons/soc03.svg" alt="">
+						</div>
+					</a>
+					<a href="" class="btn">
+						<div class="button-ico">
+							<img src="./img/icons/soc04.svg" alt="">
+						</div>
+					</a>
+					<a href="" class="btn">
+						<div class="button-ico">
+							<img src="./img/icons/soc05.svg" alt="">
+						</div>
+					</a>
+				</div>
+			</div>
+			<div class="logo-inner-wrap">
+				<a href="" class="logo">
+					<img src="./img/main/logo-footer.svg" alt="">
+				</a>
+			</div>
+		</div>
+		<div class="footer-info-wrap">
+			<div class="info-wrap"><p>Все права и материалы принадлежат Motivity. Копирование и распространение материалов возможно только с указанием источника.</p></div>
+			<div class="info-wrap"><p>© 2015—2025 Motivity</p></div>
+		</div>
 	</div>
 </footer>
 <!-- /footer -->
+
+
+
+<!--popup-outer-box-->
+<div class="popup-outer-box" id="popup-order">
+	<div class="popup-box">
+		<a href="" class="btn-popup-close btn-action-ico ico-close js-popup-close"></a>
+		<div class="popup-title-wrap">
+			<div class="popup-title">Закажите персональную демонстрацию платформы</div>
+		</div>
+		<div class="popup-content-wrap">
+			<form action="/" class="frm-popup">
+				<div class="frm-row">
+					<div class="frm-field">
+						<input type="text" class="form-input inp-border" placeholder="Имя">
+					</div>
+				</div>
+				<div class="frm-row">
+					<div class="frm-field">
+						<input type="email" class="form-input inp-border" placeholder="E-mail">
+					</div>
+				</div>
+				<div class="frm-row">
+					<div class="frm-field">
+						<input type="tel" class="form-input inp-border" placeholder="+7 (999) 999-99-99">
+					</div>
+				</div>
+				<div class="frm-row">
+					<div class="frm-field">
+						<select class="form-input inp-border" required>
+							<option selected disabled hidden value="">Количество сотрудников в компании</option><!--placeholder-->
+							<option>Пункт списка</option>
+							<option>Пункт списка</option>
+							<option>Пункт списка</option>
+							<option>Пункт списка</option>
+						</select>
+					</div>
+				</div>
+				<div class="frm-row">
+					<div class="frm-field">
+						<input type="text" class="form-input inp-border" placeholder="Ваша должность">
+					</div>
+				</div>
+				<div class="frm-row">
+					<div class="frm-field">
+						<input type="text" class="form-input inp-border" placeholder="Компания">
+					</div>
+				</div>
+				<div class="frm-row">
+					<div class="frm-field">
+						<textarea class="form-input inp-border" placeholder="Комментарий"></textarea>
+					</div>
+				</div>
+				<div class="frm-row-submit">
+					<div class="frm-field field-info">
+						<div class="frm-select">
+							<input type="checkbox" id="popup-form01">
+							<label for="popup-form01">Заполняя форму, я принимаю согласие на <a href="" class="link-main">обработку персональных данных</a></label>
+						</div>
+						<div class="frm-select">
+							<input type="checkbox" id="popup-form02">
+							<label for="popup-form02">Даю согласие на получение рассылки</label>
+						</div>
+					</div>
+					<div class="frm-field field-submit">
+						<button type="button" class="btn button-att-second js-popup-open" data-popup="popup-message">
+							<div class="button-title">Отправить заявку</div>
+						</button>
+					</div>
+				</div>
+			</form>
+		</div>
+	</div>
+</div><!--/popup-outer-box-->
+
+<!--popup-outer-box-->
+<div class="popup-outer-box popup-att" id="popup-message">
+	<div class="popup-box">
+		<a href="" class="btn-popup-close btn-action-ico ico-close js-popup-close"></a>
+		<div class="popup-content-wrap">
+			<div class="popup-message-box">
+				<div class="popup-title">Спасибо, мы уже передали вашу заявку менеджеру!</div>
+				<div class="elm-photo">
+					<img src="./img/popup.svg" alt="">
+				</div>
+			</div>
+		</div>
+	</div>
+</div><!--/popup-outer-box-->
+
+<!--popup-outer-box-->
+<div class="popup-outer-box popup-cookies" id="popup-cookies">
+	<div class="popup-box">
+		<div class="popup-content-wrap">
+			<div class="popup-cookies-box">
+				<div class="title-wrap">
+					<div class="elm-ico">
+						<img src="./img/icons/cookies.svg" alt="">
+					</div>
+					<div class="info-wrap">
+						<p>Мы ценим ваш опыт и используем cookies, чтобы сделать блог удобнее и персонализировать рекомендации. Подробнее о том, как мы работаем с данными, — в Политике Конфиденциальности.</p>
+					</div>
+				</div>
+				<div class="actions-wrap">
+					<div class="action-wrap">
+						<a href="" class="btn button-gray">
+							<div class="button-title">Настроить</div>
+						</a>
+					</div>
+					<div class="action-wrap">
+						<a href="" class="btn js-popup-close js-popup-close">
+							<div class="button-title">Принять всё</div>
+						</a>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</div><!--/popup-outer-box-->
+
+
+
+
+
+<!--popup-outer-box-->
+<div class="popup-outer-box" id="popup-form">
+	<div class="popup-box bg-white">
+		<a href="" class="btn-popup-close btn-action-ico ico-close js-popup-close"></a>
+		<div class="popup-title-wrap">
+			<div class="popup-title title-large title-left">Попробуйте все функции — 14&nbsp;дней бесплатно!</div>
+		</div>
+		<div class="popup-content-wrap">
+			<form action="/" class="frm-popup">
+				<div class="frm-row">
+					<div class="frm-field">
+						<input type="text" class="form-input inp-border" placeholder="Имя">
+					</div>
+				</div>
+				<div class="frm-row">
+					<div class="frm-field">
+						<input type="email" class="form-input inp-border" placeholder="E-mail">
+					</div>
+				</div>
+				<div class="frm-row">
+					<div class="frm-field">
+						<input type="tel" class="form-input inp-border" placeholder="+7 (999) 999-99-99">
+					</div>
+				</div>
+				<div class="frm-row">
+					<div class="frm-field">
+						<input type="text" class="form-input inp-border" placeholder="Компания">
+					</div>
+				</div>
+				<div class="frm-row">
+					<div class="frm-field">
+						<select class="form-input inp-border" required>
+							<option selected disabled hidden value="">Количество сотрудников в компании</option><!--placeholder-->
+							<option>Пункт списка</option>
+							<option>Пункт списка</option>
+							<option>Пункт списка</option>
+							<option>Пункт списка</option>
+						</select>
+					</div>
+				</div>
+				<div class="frm-row-submit">
+					<div class="frm-field field-submit">
+						<button type="button" class="btn button-blue js-popup-open" data-popup="popup-message">
+							<div class="button-title">Отправить заявку</div>
+						</button>
+					</div>
+					<div class="frm-field field-desc">Отправляя форму, я&nbsp;даю согласие на&nbsp;обработку персональных данных в&nbsp;соответствии с&nbsp;<a href="" class="link-main">политикой конфиденциальности</a></div>
+				</div>
+			</form>
+			<div class="popup-message-wrap">
+				<div class="elm-message">
+					<div class="elm-ico">
+						<img src="./img/icons/email.svg" alt="">
+					</div>
+					<div class="ms-title">Если вы уже наш клиент, и вам нужно войти на платформу, пожалуйста, напишите на <a href="mailto:help@motivity.ru" class="link-main">help@motivity.ru</a></div>
+				</div>
+			</div>
+		</div>
+	</div>
+</div><!--/popup-outer-box-->
